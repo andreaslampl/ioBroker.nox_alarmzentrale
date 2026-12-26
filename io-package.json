@@ -1,8 +1,12 @@
 {
   "common": {
     "name": "nox_alarmzentrale",
-    "version": "0.1.7",
+    "version": "0.1.8",
     "news": {
+      "0.1.8": {
+        "en": "inputs.N.noAlarm: input profile 1 'Kein Alarm' from the export list (SmartView leaves them out of its detector list)",
+        "de": "inputs.N.noAlarm: Eingangsprofil 1 „Kein Alarm“ aus der Exportliste (SmartView zeigt diese Eingänge nicht mehr als Melder)"
+      },
       "0.1.7": {
         "en": "Per area (with the export list): ready to arm, open detectors, detectors in alarm (areas.N.ready / openInputs / openCount / alarmInputs)",
         "de": "Pro Bereich (mit Exportliste): scharfschaltbereit, offene Melder, ausgelöste Melder (areas.N.ready / openInputs / openCount / alarmInputs)"

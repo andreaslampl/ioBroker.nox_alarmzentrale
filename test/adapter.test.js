@@ -264,8 +264,11 @@ test('per area: ready to arm and which detectors are open / in alarm (areas from
         nx.input(10004); // Modul Keller fehlt (area 1)
         nx.input(10005); // Tür Eingang (area 1)
         nx.input(10007); // Fenster (area 2)
+        nx.input(10001); // Zentrale offen: profile 1 "Kein Alarm"
     });
     await until(() => adapter.val('areas.1.ready') === true && adapter.val('areas.2.ready') === true);
+    assert.equal(adapter.val('inputs.10005.noAlarm'), false);
+    assert.equal(adapter.val('inputs.10001.noAlarm'), true);
     nox.input(10005, 1);
     nox.input(10007, 1 | 4); // open but deactivated: does not count
     await until(() => adapter.val('areas.1.ready') === false);

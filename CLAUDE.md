@@ -93,6 +93,9 @@ the generic modbus adapter + Blockly and wanted readable states instead.
   tile -> per area (inputArea from the export list) `ready`, `openInputs`, `openCount`, `alarmInputs` (`areaSummary()`);
   open or sabotage counts, deactivated and profile 1 ("Kein Alarm" in the owner's NOX) do not.
 
+- 0.1.8: owner saw info inputs (MIO/IO "… offen", profile 1 "Kein Alarm") in SmartView's detector list -> state `inputs.N.noAlarm`
+  (only for inputs from the export list); SmartView 0.87.4 skips inputs with noAlarm true.
+
 ## Conventions
 
 - UI texts and README in German, code and comments in English.

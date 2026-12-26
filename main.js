@@ -272,6 +272,9 @@ class Nox extends utils.Adapter {
         if (this.inputArea.has(r)) {
             await this.extendObject(`${p}.area`, ro('Bereich (laut Exportliste)', 'number', 'value'));
             await this.put(`${p}.area`, this.inputArea.get(r));
+            // profile 1 "Kein Alarm" (info inputs, key switch ...): SmartView leaves them out of its detector list
+            await this.extendObject(`${p}.noAlarm`, ro('Kein Alarm-Melder (Eingangsprofil 1 laut Exportliste)', 'boolean', 'indicator'));
+            await this.put(`${p}.noAlarm`, this.noAlarm.has(r));
         }
         await this.extendObject(`${p}.open`, ro('Offen / Bewegung', 'boolean', 'sensor'));
         await this.extendObject(`${p}.closed`, ro('Geschlossen (true = zu, false = auf)', 'boolean', 'indicator'));

@@ -54,7 +54,8 @@ Der Adapter liest beim Start alle Register der angegebenen Bereiche und legt nur
 | `alarmInputs` | welche Melder den Alarm ausgelöst haben |
 
 **Melder** `nox_alarmzentrale.0.inputs.<Register>`: `open` (offen/Bewegung), `closed` (true = zu, false = auf), `sabotage`, `deactivated` (abgeschaltet –
-mit Steuern auch schaltbar), `alarm`, `open2`, `raw`, `ack` (nur mit Steuern: Alarm quittieren).
+mit Steuern auch schaltbar), `alarm`, `open2`, `raw`, `ack` (nur mit Steuern: Alarm quittieren). Mit Exportliste zusätzlich `area` (Bereich)
+und `noAlarm` (true = Eingangsprofil 1 „Kein Alarm“, z. B. Gehäusekontakte – SmartView zeigt diese nicht in der Melderliste).
 
 **Alle Alarme quittieren**: `nox_alarmzentrale.0.control.ackAll` (nur mit Steuern).
 
